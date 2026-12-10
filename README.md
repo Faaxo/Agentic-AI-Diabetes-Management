@@ -1,15 +1,12 @@
+An Agentic AI System for Personalized Diabetes Management
 
-An Agentic AI System for Personalized Diabetes Management and Healthcare Recommendations
-
-Project Overview
+**Project Overview**
 
 This undergraduate Final Year Project explores the application of Artificial Intelligence in personalized diabetes management.
 
 It combines Machine Learning and Retrieval-Augmented Generation (RAG) to predict diabetes type and provide relevant healthcare information and recommendations using a diabetes-focused knowledge base.
 
-The project demonstrates how AI-based approaches can support access to personalized health information and help users better understand diabetes management.
-
-Technologies Used
+**Technologies Used**
 
 - Python
 - Scikit-learn
@@ -21,11 +18,11 @@ Technologies Used
 - Google Gemini
 - Tkinter
 
-How the System Works
+**How the System Works**
 
 The system combines machine learning-based diabetes prediction with retrieval-based healthcare information and recommendations.
 
-Diabetes Prediction
+**Diabetes Prediction**
 
 Machine learning models analyze patient-related input data to predict the diabetes type.
 
@@ -36,7 +33,7 @@ The project explores four classification algorithms:
 - Gaussian Naive Bayes
 - Random Forest
 
-Knowledge Retrieval and Recommendations
+**Knowledge Retrieval and Recommendations**
 
 The RAG component retrieves relevant information from a diabetes-focused knowledge base.
 
@@ -47,7 +44,7 @@ The process involves:
 3. Storing and searching information using FAISS.
 4. Providing the retrieved context to Google Gemini to generate responses and recommendations.
 
-Project Structure
+**Project Structure**
 
 The repository contains three main directories:
 
@@ -57,7 +54,7 @@ The repository contains three main directories:
 
 The repository also includes the README file, requirements file, and Git ignore configuration.
 
-Installation and Setup
+**Installation and Setup**
 
 Step 1: Clone the Repository
 
@@ -97,7 +94,7 @@ jupyter notebook
 
 Open the required notebook from the notebooks directory.
 
-Google Gemini API Configuration
+**Google Gemini API Configuration**
 
 The RAG component uses Google Gemini to generate responses based on retrieved information. A valid Gemini API key is required for this functionality.
 
@@ -111,7 +108,7 @@ Launch Jupyter Notebook from the same PowerShell session.
 
 Replace YOUR_API_KEY with your own Gemini API key. For security, store the key as an environment variable rather than directly in the source code.
 
-Running the Project
+**Running the Project**
 
 1. Clone the repository and install the required dependencies.
 2. Ensure the dataset and domain knowledge documents are available in their respective directories.
@@ -119,19 +116,19 @@ Running the Project
 4. Open the relevant notebook from the notebooks directory.
 5. Run the notebook cells to initialize and use the system.
 
-Project Limitations
+**Project Limitations**
 
 - The project focuses specifically on diabetes rather than covering all diseases.
 - The quality of retrieved information and generated recommendations depends on the available knowledge documents and underlying models.
 - The system is a prototype and has not been established as a clinically validated medical tool.
 
-Disclaimer
+**Disclaimer**
 
 This project is developed for educational and research purposes only. It is not intended to replace professional medical advice, diagnosis, or treatment. Users should consult qualified healthcare professionals for medical decisions.
 
-Author
+**Author**
 
 Faiza Salam
 
-BS Computer Science Graduate
+BS Computer Science Graduate  
 Government Post Graduate Jahanzeb College, Swat
